@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>금융회사의 VASPs AML 위험평가 근거 및 방법론 개선 과제 | 안상선 발표 (2022.04.11)</title>
+<meta name="description" content="금융회사가 가상자산사업자(VASP)의 자금세탁 위험을 평가하는 근거와 계량지표·내부통제 평가의 개선 과제를 다룬 안상선((주)M-Robo 대표)의 2022년 4월 11일 발표 자료.">
+<meta property="og:title" content="금융회사의 VASPs AML 위험평가 근거 및 방법론 개선 과제">
+<meta property="og:description" content="안상선 발표 (2022.04.11) · 발표 자료 24장과 PDF 원문">
+<meta property="og:image" content="https://adminmrobo.github.io/vasp_aml_risk_lab/assets/og.jpg">
+<meta property="og:type" content="article">
+<style>
+:root{--ink:#1f2a33;--sub:#5b6873;--line:#e3e8ec;--accent:#8b5a2b;--blue:#1d9bd8;--bg:#ffffff;--soft:#f6f8fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.7}
+a{color:var(--blue)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+header.top{border-bottom:1px solid var(--line);font-size:14px}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+header.top b{letter-spacing:.06em}
+.hero{padding:28px 0 8px}
+.hero img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;image-rendering:pixelated;border:1px solid var(--line)}
+.kicker{margin:22px 0 4px;color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.08em}
+h1{margin:0 0 8px;font-size:clamp(24px,3.4vw,36px);line-height:1.35}
+.meta{color:var(--sub);font-size:15px;margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px}
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;border:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;background:#fff}
+.btn.main{background:var(--ink);color:#fff;border-color:var(--ink)}
+.box{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:0 0 30px}
+.box h2{margin:0 0 6px;font-size:17px}
+.box ul{margin:6px 0 0;padding-left:20px}
+h2.sec{font-size:21px;margin:34px 0 12px}
+.viewer{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.stage{position:relative;background:#fbfcfd;display:flex;justify-content:center;align-items:center}
+.stage img{width:100%;height:auto;display:block}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-top:1px solid var(--line);font-size:15px}
+.nav button{border:1px solid var(--line);background:#fff;border-radius:9px;padding:8px 14px;font-size:15px;cursor:pointer}
+.nav button:disabled{opacity:.35;cursor:default}
+.nav .cap{flex:1;text-align:center;color:var(--sub)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:14px 0 0}
+.grid button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px;cursor:pointer;text-align:left;font-size:12.5px;color:var(--sub)}
+.grid button img{width:100%;display:block;border-radius:6px;margin-bottom:4px}
+.grid button.on{outline:2px solid var(--blue)}
+.part{font-size:13px;color:var(--accent);font-weight:700;margin:22px 0 0;letter-spacing:.05em}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td{border-top:1px solid var(--line);padding:8px 6px;vertical-align:top}
+td:first-child{white-space:nowrap;color:var(--sub);width:7.5em}
+footer{margin:44px 0 0;padding:22px 0 40px;border-top:1px solid var(--line);color:var(--sub);font-size:14px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><b>AHNBOAT LAB · ARTICLES</b><a href="https://ahnboat.xyz/#/articles">Ahn's Articles &amp; Presentations</a></div></header>
+<main class="wrap">
+  <section class="hero">
+    <img src="assets/cover.webp" alt="박사가 발표대에서 설명하고 하루가 돋보기로 화면을 살피는 픽셀 그림. 화면 속 코인이 거래소 부스와 검사 게이트를 지나 은행 금고로 가고, 일부에는 빨간 경고등이 켜진다.">
+    <p class="kicker">PRESENTATION · 2022.04.11</p>
+    <h1>금융회사의 VASPs AML 위험평가 근거 및 방법론 개선 과제</h1>
+    <p class="meta">안상선 ((주)M-Robo 대표, 경제학 박사) · 전경련 발표</p>
+    <div class="btns">
+      <a class="btn main" href="#slides">발표 자료 보기 (24장)</a>
+      <a class="btn" href="assets/vasp_aml_risk_assessment_2022-04-11.pdf" download>PDF 내려받기</a>
+      <a class="btn" href="https://ahnboat.xyz/#/articles">다른 논문·발표</a>
+    </div>
+    <div class="box">
+      <h2>이 발표는</h2>
+      은행 같은 금융회사가 가상자산사업자(VASP)와 거래하기 전에 그 사업자의 자금세탁 위험을 어떤 근거로, 어떤 방법으로 평가하는지 정리하고, 평가 방법에서 보완할 점을 제안했습니다.
+      <ul>
+        <li>평가의 근거: 특정금융정보법의 가상자산사업자 정의, 국가 자금세탁·테러자금조달 위험평가(2018), FATF 상호평가(2020), 은행연합회 평가방안(2021)</li>
+        <li>제안한 개선 과제: 고위험·신용도 같은 평가기준을 숫자로 산출하는 방법을 구체화하고, 내부통제 제도를 실제로 운영할 인력·인프라와 운영 성과를 평가할 방안을 마련하기</li>
+        <li>첨부: 통계·머신러닝으로 가상자산 가격 변동성을 재는 DeFi 리스크 측정 방안</li>
+      </ul>
+    </div>
+  </section>
+
+  <h2 class="sec" id="slides">발표 자료</h2>
+  <div class="viewer">
+    <div class="stage"><img id="big" src="slides/01.webp" alt=""></div>
+    <div class="nav">
+      <button id="prev" aria-label="이전 장">◀ 이전</button>
+      <span class="cap" id="cap"></span>
+      <button id="next" aria-label="다음 장">다음 ▶</button>
+    </div>
+  </div>
+  <div id="thumbs"></div>
+
+  <h2 class="sec">발표 순서</h2>
+  <table>
+    <tr><td>1–2장</td><td>표지 · 발표자 소개</td></tr>
+    <tr><td>3–4장</td><td>용어 소개 — VASP(가상자산사업자), AML(자금세탁방지)</td></tr>
+    <tr><td>5–7장</td><td>VASP의 자금세탁 위험 — 국가 위험평가(2018), FATF 상호평가(2020)</td></tr>
+    <tr><td>8장</td><td>금융기관의 평가방안 — 은행연합회 단계별 평가(필수요건 → 고유위험 → 통제위험 → 위험등급)</td></tr>
+    <tr><td>9–10장</td><td>개선 과제 — 계량지표 산정 기준, 내부통제의 실현 가능성과 질적 평가</td></tr>
+    <tr><td>11–12장</td><td>인수위 제안 내용 · 맺음</td></tr>
+    <tr><td>13–20장</td><td>(첨부) 암호화폐 리스크 평가 방안 — DeFi 구조적 취약성, 변동성 예측, 두꺼운 꼬리(Fat-Tail) 분포 추정</td></tr>
+    <tr><td>21–24장</td><td>회사 소개 · 지식재산권 · 수상 현황</td></tr>
+  </table>
+</main>
+<footer><div class="wrap">© 안상선 · (주)M-Robo — 발표 당시(2022년 4월) 자료를 그대로 옮겼습니다. 법령·제도는 그 뒤 바뀌었을 수 있습니다. · <a href="https://ahnboat.xyz/">ahnboat.xyz</a></div></footer>
+<script>
+(function(){
+  var N=24, cur=1;
+  var parts={1:"본 발표",13:"(첨부) 암호화폐 리스크 평가 방안",21:"회사 소개"};
+  var big=document.getElementById('big'), cap=document.getElementById('cap');
+  var prev=document.getElementById('prev'), next=document.getElementById('next'), box=document.getElementById('thumbs');
+  function pad(n){return (n<10?'0':'')+n;}
+  var html='';
+  for(var i=1;i<=N;i++){
+    if(parts[i]) html+=(i>1?'</div>':'')+'<p class="part">'+parts[i]+'</p><div class="grid">';
+    html+='<button data-n="'+i+'"><img loading="lazy" src="slides/'+pad(i)+'.webp" alt="">'+i+'장</button>';
+  }
+  box.innerHTML=html+'</div>';
+  function show(n,scroll){
+    cur=Math.max(1,Math.min(N,n));
+    big.src='slides/'+pad(cur)+'.webp'; big.alt='발표 자료 '+cur+'장';
+    cap.textContent=cur+' / '+N;
+    prev.disabled=cur===1; next.disabled=cur===N;
+    var bs=box.querySelectorAll('button');
+    for(var k=0;k<bs.length;k++) bs[k].className=(+bs[k].getAttribute('data-n')===cur)?'on':'';
+    try{history.replaceState(null,'','#s'+cur);}catch(e){}
+    if(scroll) document.getElementById('slides').scrollIntoView({behavior:'smooth'});
+  }
+  prev.onclick=function(){show(cur-1);}; next.onclick=function(){show(cur+1);};
+  box.onclick=function(e){var b=e.target.closest('button'); if(b) show(+b.getAttribute('data-n'),true);};
+  document.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
+  var m=location.hash.match(/^#s(\d+)$/); show(m?+m[1]:1,!!m);
+})();
+</script>
+</body>
+</html>

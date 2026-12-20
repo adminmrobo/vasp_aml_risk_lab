@@ -1,5 +1,7 @@
 # 금융회사의 VASPs AML 위험평가 근거 및 방법론 개선 과제
 
+[![금융회사의 VASPs AML 위험평가 — 표지](assets/cover.webp)](https://adminmrobo.github.io/vasp_aml_risk_lab/)
+
 안상선((주)M-Robo 대표, 경제학 박사)의 2022년 4월 11일 전경련 발표 자료입니다.
 
 - 보기: https://adminmrobo.github.io/vasp_aml_risk_lab/
